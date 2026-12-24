@@ -16,12 +16,31 @@
       <title>קו ההגנה הראשון - זיהוי התחזויות והנדסה חברתית</title>
       <item identifier="ITEM-1" identifierref="RES-1" isvisible="true">
         <title>קו ההגנה הראשון</title>
+        <imsss:sequencing>
+          <imsss:objectives>
+            <imsss:primaryObjective objectiveID="PRIMARYOBJ" satisfiedByMeasure="true">
+              <imsss:minNormalizedMeasure>0.7</imsss:minNormalizedMeasure>
+            </imsss:primaryObjective>
+          </imsss:objectives>
+        </imsss:sequencing>
       </item>
     </organization>
   </organizations>
   <resources>
     <resource identifier="RES-1" type="webcontent" adlcp:scormType="sco" href="index.html">
       <file href="index.html"/>
+      <file href="css/style.css"/>
+      <file href="fonts/simpler-1.ttf"/>
+      <file href="fonts/simpler-2.ttf"/>
+      <file href="fonts/simpler-3.ttf"/>
+      <file href="images/img-1.svg"/>
+      <file href="images/img-2.svg"/>
+      <file href="images/img-3.jpg"/>
+      <file href="js/course-1.js"/>
+      <file href="js/course-2.js"/>
+      <file href="js/scorm-api.js"/>
+      <file href="js/summary-pdf.js"/>
+      <file href="pdf/summary.pdf"/>
     </resource>
   </resources>
 </manifest>
